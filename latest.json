@@ -1,11 +1,11 @@
 {
   "grade": "CH10",
   "unit": "INR per KG",
-  "effective_date": "2026-12-10",
-  "price_127mm": 334.05,
-  "price_152mm": 332.55,
-  "price_178_203_229_254mm": 330.05,
-  "updated_at_utc": "2026-12-10T18:53:56Z",
+  "effective_date": "2026-12-18",
+  "price_127mm": 322.45,
+  "price_152mm": 320.95,
+  "price_178_203_229_254mm": 318.45,
+  "updated_at_utc": "2026-12-18T10:01:21Z",
   "history": [
     {
       "effective_date": "2025-02-25",
@@ -414,6 +414,12 @@
       "price_127mm": 334.05,
       "price_152mm": 332.55,
       "price_178_203_229_254mm": 330.05
+    },
+    {
+      "effective_date": "2026-12-18",
+      "price_127mm": 322.45,
+      "price_152mm": 320.95,
+      "price_178_203_229_254mm": 318.45
     }
   ]
 }
